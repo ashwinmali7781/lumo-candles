@@ -1,0 +1,31 @@
+.candle-wrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.candle-body {
+  border-radius: 4px 4px 2px 2px;
+  position: relative;
+  z-index: 1;
+}
+.candle-wick {
+  background: #3D2B1F;
+  z-index: 2;
+}
+.flame-outer {
+  background: radial-gradient(ellipse at 50% 80%, #F0A040, #F07020, rgba(240,100,20,0));
+  border-radius: 50% 50% 30% 30%;
+  position: relative;
+  transform: translateX(-1px);
+  animation: flicker 2.5s ease-in-out infinite;
+  z-index: 3;
+}
+.flame-inner {
+  background: radial-gradient(ellipse at 50% 90%, #FFEAA0, #FFD060, rgba(255,200,60,0));
+  border-radius: 50% 50% 30% 30%;
+  position: relative;
+  margin-bottom: -4px;
+  animation: flicker 1.8s ease-in-out infinite;
+  z-index: 4;
+}

@@ -1,0 +1,21 @@
+.marquee-strip {
+  background: var(--brown);
+  padding: 0.9rem 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.marquee-inner {
+  display: inline-flex;
+  animation: marquee 28s linear infinite;
+}
+.marquee-item {
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--sand);
+  padding: 0 2rem;
+}
+.marquee-dot {
+  color: var(--brown-light);
+  margin-left: 2rem;
+}
