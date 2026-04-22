@@ -13,7 +13,7 @@ function App() {
   const [products, setProducts] = useState([]);
 
   useEffect(() => {
-    fetch('/api/products')
+    fetch('https://lumo-candles.onrender.com')
       .then(r => r.json())
       .then(data => { if (data.success) setProducts(data.products); })
       .catch(() => {
